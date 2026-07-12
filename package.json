@@ -1,0 +1,9 @@
+{
+  "name": "uuidv",
+  "version": "1.0.0",
+  "description": "Generate v4 UUIDs and validate UUID strings, stdin-friendly, zero dependencies.",
+  "main": "uuidv.js",
+  "bin": { "uuidv": "./uuidv.js" },
+  "scripts": { "test": "node test.js" },
+  "license": "MIT"
+}
