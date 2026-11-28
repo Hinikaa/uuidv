@@ -1,9 +1,25 @@
 {
   "name": "uuidv",
   "version": "1.0.0",
-  "description": "Generate v4 UUIDs and validate UUID strings, stdin-friendly, zero dependencies.",
+  "description": "Zero-dependency RFC 9562 UUIDv4 & UUIDv7 generator, inspector, and validator.",
   "main": "uuidv.js",
-  "bin": { "uuidv": "./uuidv.js" },
-  "scripts": { "test": "node test.js" },
+  "bin": {
+    "uuidv": "./uuidv.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "uuid",
+    "uuidv4",
+    "uuidv7",
+    "rfc9562",
+    "rfc4122",
+    "cli",
+    "zero-dependency"
+  ],
   "license": "MIT"
 }
