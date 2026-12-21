@@ -8,7 +8,7 @@
       <img src="https://img.shields.io/github/actions/workflow/status/Hinikaa/uuidv/ci.yml?branch=main&style=flat-square&color=7dcfff&label=CI" alt="CI status" />
     </a>
     <a href="LICENSE">
-      <img src="https://img.shields.io/badge/license-MIT-9ece6a?style=flat-square" alt="MIT License" />
+      <img src="https://img.shields.io/badge/license-MITNC--1.0-red.svg?style=flat-square" alt="License: MITNC-1.0" />
     </a>
     <img src="https://img.shields.io/badge/node-%3E%3D18-7aa2f7?style=flat-square" alt="Node.js 18+" />
     <img src="https://img.shields.io/badge/dependencies-0-7dcfff?style=flat-square" alt="Zero dependencies" />
@@ -132,4 +132,4 @@ const info = inspect(id);
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — permissive MIT-style terms for everyone except Anthropic, PBC and Claude (changed from MIT on 2026-12-21; prior commits remain under MIT).
